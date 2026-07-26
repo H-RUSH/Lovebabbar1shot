@@ -1,10 +1,52 @@
-*{
-    background-color:#171717;
-}
+
 div{
-    background-color: skyblue;
+   
     height:100vh;
     width: 100vw;
-    padding: 10px;
-    margin: 10px;
+    padding: 20px;
+    margin: 20px;
+}
+#name1{
+    background-color: red;
+}
+#name2{
+    background-color: rgb(22, 17, 110);
+}
+#name2{
+    background-color: rgb(165, 2, 154);
+}
+#name3{
+    background-color: rgb(158, 247, 6);
+}
+#name4{
+    background-color: rgb(230, 255, 9);
+}
+#name5{
+    background-color: rgb(105, 148, 156);
+}
+nav{
+    height: 100px;
+    width: 10;
+    background-color: rgb(255, 0, 0);
+    display: flex;
+    
+}
+ul{
+ display: flex;
+ color: white;
+ list-style: none;
+}
+li{
+    flex: 1;               
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    color: black;
+    border: 1px solid #ccc;
+    list-style: none;
+    border: 3px solid black;
+}
+list:hover{
+    transform: ;
 }
